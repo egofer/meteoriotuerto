@@ -3,7 +3,7 @@
 **Barrio de Arriba, Riotuerto (Cantabria, España)**
 
 > [!IMPORTANT]
-> **Datos parciales y provisionales:** El año 2026 se encuentra actualmente en curso. Las estadísticas, gráficos y acumulados reflejados en este almanaque corresponden al periodo observado hasta la última actualización (2026-12-01) y tienen carácter estrictamente provisional hasta el cierre definitivo del año natural.
+> **Datos parciales y provisionales:** El año 2026 se encuentra actualmente en curso. Las estadísticas, gráficos y acumulados reflejados en este almanaque corresponden al periodo observado hasta la última actualización (2026-12-03) y tienen carácter estrictamente provisional hasta el cierre definitivo del año natural.
 
 ## 📝 Descripción sinóptica
 
@@ -45,7 +45,7 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 | **🌡️ Temperaturas** | Media anual | **15.5 ºC** | |
 | | Máxima absoluta | **41.3 ºC** | 2026-06-24 |
 | | Mínima absoluta | **-1.4 ºC** | 2026-01-04 |
-| | Media de las máximas | 21.6 ºC | |
+| | Media de las máximas | 21.5 ºC | |
 | | Media de las mínimas | 10.6 ºC | |
 | | Mayor oscilación térmica diaria | 25.2 ºC | 2026-07-06 |
 | **❄️ Días de Tª** | Heladas (Mín ≤0 ºC) | 2 días | |
@@ -82,4 +82,4 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 | **Septiembre** | 18.7 | 36.2 | 9.4 | 81.7 | 48.0 |
 | **Octubre** | 15.1 | 28.3 | 4.0 | 224.5 | 38.5 |
 | **Noviembre** | 12.7 | 24.3 | 3.1 | 171.4 | 71.6 |
-| **Diciembre** | 8.1 | 15.1 | 3.9 | 0.3 | 7.2 |
+| **Diciembre** | 7.3 | 16.0 | 2.6 | 0.3 | 13.0 |
