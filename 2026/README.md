@@ -7,7 +7,7 @@
 
 ## 📝 Descripción sinóptica
 
-El año 2026 en la estación meteorológica automática de Barrio de Arriba (Riotuerto) registra una temperatura media acumulada de **15.2 ºC** y una precipitación total de **1779.7 mm** distribuida en **193 días de lluvia apreciable (≥0,2 mm)**.
+El año 2026 en la estación meteorológica automática de Barrio de Arriba (Riotuerto) registra una temperatura media acumulada de **15.2 ºC** y una precipitación total de **1779.9 mm** distribuida en **192 días de lluvia apreciable (≥0,2 mm)**.
 
 * **Temperaturas extremas:** La máxima absoluta alcanzó los **41.3 ºC** (2026-06-24), mientras que la mínima absoluta descendió hasta **-1.4 ºC** (2026-01-04). Se registraron **4 noches tropicales (mínima ≥20 ºC)**.
 * **Régimen pluviométrico:** El día más lluvioso dejó **83.8 mm** (2026-10-07). El mes con mayor precipitación fue **Marzo** con **302.0 mm**, mientras que el más seco fue **Agosto** (56.3 mm).
@@ -45,7 +45,7 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 | **🌡️ Temperaturas** | Media anual | **15.2 ºC** | |
 | | Máxima absoluta | **41.3 ºC** | 2026-06-24 |
 | | Mínima absoluta | **-1.4 ºC** | 2026-01-04 |
-| | Media de las máximas | 21.3 ºC | |
+| | Media de las máximas | 21.2 ºC | |
 | | Media de las mínimas | 10.3 ºC | |
 | | Mayor oscilación térmica diaria | 25.2 ºC | 2026-07-06 |
 | **❄️ Días de Tª** | Heladas (Mín ≤0 ºC) | 2 días | |
@@ -54,8 +54,8 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 | | Calor (>30 ºC) | 31 días | |
 | | Calor intenso (>35 ºC) | 11 días | |
 | | Calor extremo (>40 ºC) | 1 días | |
-| **☔ Precipitaciones** | **Acumulado total** | **1779.7 mm** | |
-| | Días de lluvia (≥0,2 mm) | 193 días | |
+| **☔ Precipitaciones** | **Acumulado total** | **1779.9 mm** | |
+| | Días de lluvia (≥0,2 mm) | 192 días | |
 | | Días de lluvia (≥1 mm) | 135 días | |
 | | Días de lluvia (≥10 mm) | 57 días | |
 | | Días de lluvia (≥30 mm) | 9 días | |
@@ -65,13 +65,13 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 | **💨 Viento** | Velocidad media | 2.4 km/h | |
 | | Racha máxima | **73.4 km/h** | 2026-01-21 |
 | | Días con rachas ≥40 km/h | 44 días | |
-| **☀️ Radiación** | Radiación solar máxima | 1028.1 W/m² | Índice UV máx: 14 |
+| **☀️ Radiación** | Radiación solar máxima | 1028.1 W/m² | Índice UV máx: 9 |
 
 ### Desglose mensual
 
 | Mes | Tª Media (ºC) | Tª Máx (ºC) | Tª Mín (ºC) | Precipitación (mm) | Racha máx (km/h) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Enero** | 9.3 | 20.0 | -1.4 | 196.0 | 73.4 |
+| **Enero** | 9.3 | 20.0 | -1.4 | 195.2 | 73.4 |
 | **Febrero** | 11.9 | 26.2 | 2.5 | 224.2 | 66.3 |
 | **Marzo** | 10.6 | 24.4 | 1.2 | 302.0 | 43.9 |
 | **Abril** | 14.2 | 31.8 | 5.7 | 71.2 | 27.7 |
@@ -82,4 +82,4 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 | **Septiembre** | 18.7 | 36.2 | 9.4 | 81.7 | 48.0 |
 | **Octubre** | 15.1 | 28.3 | 4.0 | 224.5 | 38.5 |
 | **Noviembre** | 12.7 | 24.3 | 3.1 | 171.4 | 71.6 |
-| **Diciembre** | 9.7 | 18.2 | 1.6 | 83.5 | 66.2 |
+| **Diciembre** | 9.7 | 18.2 | 1.6 | 84.5 | 66.2 |
