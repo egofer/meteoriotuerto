@@ -3,11 +3,11 @@
 **Barrio de Arriba, Riotuerto (Cantabria, España)**
 
 > [!IMPORTANT]
-> **Datos parciales y provisionales:** El año 2026 se encuentra actualmente en curso. Las estadísticas, gráficos y acumulados reflejados en este almanaque corresponden al periodo observado hasta la última actualización (2026-12-28) y tienen carácter estrictamente provisional hasta el cierre definitivo del año natural.
+> **Datos parciales y provisionales:** El año 2026 se encuentra actualmente en curso. Las estadísticas, gráficos y acumulados reflejados en este almanaque corresponden al periodo observado hasta la última actualización (2026-12-29) y tienen carácter estrictamente provisional hasta el cierre definitivo del año natural.
 
 ## 📝 Descripción sinóptica
 
-El año 2026 en la estación meteorológica automática de Barrio de Arriba (Riotuerto) registra una temperatura media acumulada de **15.1 ºC** y una precipitación total de **1924.9 mm** distribuida en **200 días de lluvia apreciable (≥0,2 mm)**.
+El año 2026 en la estación meteorológica automática de Barrio de Arriba (Riotuerto) registra una temperatura media acumulada de **15.0 ºC** y una precipitación total de **1924.9 mm** distribuida en **200 días de lluvia apreciable (≥0,2 mm)**.
 
 * **Temperaturas extremas:** La máxima absoluta alcanzó los **41.3 ºC** (2026-06-24), mientras que la mínima absoluta descendió hasta **-1.4 ºC** (2026-01-04). Se registraron **4 noches tropicales (mínima ≥20 ºC)**.
 * **Régimen pluviométrico:** El día más lluvioso dejó **83.8 mm** (2026-10-07). El mes con mayor precipitación fue **Marzo** con **302.0 mm**, mientras que el más seco fue **Agosto** (56.3 mm).
@@ -42,7 +42,7 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 
 | Categoría | Parámetro | Valor | Fecha / Notas |
 | :--- | :--- | :--- | :--- |
-| **🌡️ Temperaturas** | Media anual | **15.1 ºC** | |
+| **🌡️ Temperaturas** | Media anual | **15.0 ºC** | |
 | | Máxima absoluta | **41.3 ºC** | 2026-06-24 |
 | | Mínima absoluta | **-1.4 ºC** | 2026-01-04 |
 | | Media de las máximas | 21.1 ºC | |
