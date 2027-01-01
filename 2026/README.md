@@ -45,7 +45,7 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 | | Media de las máximas | 21.0 ºC | |
 | | Media de las mínimas | 10.2 ºC | |
 | | Mayor oscilación térmica diaria | 25.2 ºC | 2026-07-06 |
-| **❄️ Días de Tª** | Heladas (Mín ≤0 ºC) | 1 días | |
+| **❄️ Días de Tª** | Heladas (Mín ≤0 ºC) | 2 días | |
 | | Noches tropicales (Mín ≥20 ºC) | 4 días | |
 | | Noches tórridas o ecuatoriales (Mín ≥25 ºC) | 0 días | |
 | | Calor (>30 ºC) | 31 días | |
@@ -68,7 +68,7 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 
 | Mes | Tª Media (ºC) | Tª Máx (ºC) | Tª Mín (ºC) | Precipitación (mm) | Racha máx (km/h) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Enero** | 9.4 | 20.0 | -1.4 | 195.2 | 73.4 |
+| **Enero** | 9.3 | 20.0 | -1.4 | 195.2 | 73.4 |
 | **Febrero** | 11.9 | 26.2 | 2.5 | 224.2 | 66.3 |
 | **Marzo** | 10.6 | 24.4 | 1.2 | 302.0 | 43.9 |
 | **Abril** | 14.2 | 31.8 | 5.7 | 71.2 | 27.7 |
