@@ -59,7 +59,7 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 | | Máxima diaria | 83.8 mm | 2026-10-07 |
 | | Mes más lluvioso | Marzo | 302.0 mm |
 | | Mes más seco | Agosto | 56.3 mm |
-| **💨 Viento** | Velocidad media | 2.4 km/h | |
+| **💨 Viento** | Velocidad media | 2.5 km/h | |
 | | Racha máxima | **73.4 km/h** | 2026-01-21 |
 | | Días con rachas ≥40 km/h | 45 días | |
 | **☀️ Radiación** | Radiación solar máxima | 1028.1 W/m² | Índice UV máx: 9 |
@@ -77,6 +77,6 @@ El año 2026 en la estación meteorológica automática de Barrio de Arriba (Rio
 | **Julio** | 21.4 | 39.2 | 12.4 | 58.5 | 27.7 |
 | **Agosto** | 20.8 | 33.3 | 11.6 | 56.3 | 34.9 |
 | **Septiembre** | 18.7 | 36.2 | 9.4 | 81.7 | 48.0 |
-| **Octubre** | 15.2 | 28.3 | 4.0 | 224.5 | 38.5 |
+| **Octubre** | 15.1 | 28.3 | 4.0 | 224.5 | 38.5 |
 | **Noviembre** | 12.7 | 24.3 | 3.1 | 171.4 | 71.6 |
 | **Diciembre** | 9.5 | 18.4 | 1.3 | 242.0 | 66.2 |
