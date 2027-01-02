@@ -3,15 +3,15 @@
 **Barrio de Arriba, Riotuerto (Cantabria, España)**
 
 > [!IMPORTANT]
-> **Datos parciales y provisionales:** El año 2027 se encuentra actualmente en curso. Las estadísticas, gráficos y acumulados reflejados en este almanaque corresponden al periodo observado hasta la última actualización (2027-01-01) y tienen carácter estrictamente provisional hasta el cierre definitivo del año natural.
+> **Datos parciales y provisionales:** El año 2027 se encuentra actualmente en curso. Las estadísticas, gráficos y acumulados reflejados en este almanaque corresponden al periodo observado hasta la última actualización (2027-01-02) y tienen carácter estrictamente provisional hasta el cierre definitivo del año natural.
 
 ## 📝 Descripción sinóptica
 
-El año 2027 en la estación meteorológica automática de Barrio de Arriba (Riotuerto) registra una temperatura media acumulada de **11.7 ºC** y una precipitación total de **0.0 mm** distribuida en **0 días de lluvia apreciable (≥0,2 mm)**.
+El año 2027 en la estación meteorológica automática de Barrio de Arriba (Riotuerto) registra una temperatura media acumulada de **12.3 ºC** y una precipitación total de **48.5 mm** distribuida en **2 días de lluvia apreciable (≥0,2 mm)**.
 
-* **Temperaturas extremas:** La máxima absoluta alcanzó los **15.2 ºC** (2027-01-01), mientras que la mínima absoluta descendió hasta **8.2 ºC** (2027-01-01).
-* **Régimen pluviométrico:** El día más lluvioso dejó **0.0 mm** (2027-01-01). El mes con mayor precipitación fue **Enero** con **0.0 mm**, mientras que el más seco fue **Enero** (0.0 mm).
-* **Viento:** La racha máxima registrada fue de **34.9 km/h** (2027-01-01), con **0 días** con rachas superiores a 40 km/h.
+* **Temperaturas extremas:** La máxima absoluta alcanzó los **15.3 ºC** (2027-01-01), mientras que la mínima absoluta descendió hasta **8.2 ºC** (2027-01-01).
+* **Régimen pluviométrico:** El día más lluvioso dejó **34.8 mm** (2027-01-02). El mes con mayor precipitación fue **Enero** con **48.5 mm**, mientras que el más seco fue **Enero** (48.5 mm).
+* **Viento:** La racha máxima registrada fue de **47.9 km/h** (2027-01-02), con **2 días** con rachas superiores a 40 km/h.
 
 ---
 
@@ -42,33 +42,33 @@ El año 2027 en la estación meteorológica automática de Barrio de Arriba (Rio
 
 | Categoría | Parámetro | Valor | Fecha / Notas |
 | :--- | :--- | :--- | :--- |
-| **🌡️ Temperaturas** | Media anual | **11.7 ºC** | |
-| | Máxima absoluta | **15.2 ºC** | 2027-01-01 |
+| **🌡️ Temperaturas** | Media anual | **12.3 ºC** | |
+| | Máxima absoluta | **15.3 ºC** | 2027-01-01 |
 | | Mínima absoluta | **8.2 ºC** | 2027-01-01 |
-| | Media de las máximas | 15.2 ºC | |
-| | Media de las mínimas | 8.2 ºC | |
-| | Mayor oscilación térmica diaria | 7.0 ºC | 2027-01-01 |
+| | Media de las máximas | 14.9 ºC | |
+| | Media de las mínimas | 9.1 ºC | |
+| | Mayor oscilación térmica diaria | 7.1 ºC | 2027-01-01 |
 | **❄️ Días de Tª** | Heladas (Mín ≤0 ºC) | 0 días | |
 | | Noches tropicales (Mín ≥20 ºC) | 0 días | |
 | | Noches tórridas o ecuatoriales (Mín ≥25 ºC) | 0 días | |
 | | Calor (>30 ºC) | 0 días | |
 | | Calor intenso (>35 ºC) | 0 días | |
 | | Calor extremo (>40 ºC) | 0 días | |
-| **☔ Precipitaciones** | **Acumulado total** | **0.0 mm** | |
-| | Días de lluvia (≥0,2 mm) | 0 días | |
-| | Días de lluvia (≥1 mm) | 0 días | |
-| | Días de lluvia (≥10 mm) | 0 días | |
-| | Días de lluvia (≥30 mm) | 0 días | |
-| | Máxima diaria | 0.0 mm | 2027-01-01 |
-| | Mes más lluvioso | Enero | 0.0 mm |
-| | Mes más seco | Enero | 0.0 mm |
-| **💨 Viento** | Velocidad media | 4.2 km/h | |
-| | Racha máxima | **34.9 km/h** | 2027-01-01 |
-| | Días con rachas ≥40 km/h | 0 días | |
+| **☔ Precipitaciones** | **Acumulado total** | **48.5 mm** | |
+| | Días de lluvia (≥0,2 mm) | 2 días | |
+| | Días de lluvia (≥1 mm) | 2 días | |
+| | Días de lluvia (≥10 mm) | 2 días | |
+| | Días de lluvia (≥30 mm) | 1 días | |
+| | Máxima diaria | 34.8 mm | 2027-01-02 |
+| | Mes más lluvioso | Enero | 48.5 mm |
+| | Mes más seco | Enero | 48.5 mm |
+| **💨 Viento** | Velocidad media | 7.2 km/h | |
+| | Racha máxima | **47.9 km/h** | 2027-01-02 |
+| | Días con rachas ≥40 km/h | 2 días | |
 | **☀️ Radiación** | Radiación solar máxima | 200.8 W/m² | Índice UV máx: 1 |
 
 ### Desglose mensual
 
 | Mes | Tª Media (ºC) | Tª Máx (ºC) | Tª Mín (ºC) | Precipitación (mm) | Racha máx (km/h) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Enero** | 11.7 | 15.2 | 8.2 | 0.0 | 34.9 |
+| **Enero** | 12.3 | 15.3 | 8.2 | 48.5 | 47.9 |

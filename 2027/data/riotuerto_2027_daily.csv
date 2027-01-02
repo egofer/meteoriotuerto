@@ -1,3 +1,4 @@
 Time,Outdoor,,,,,,,,,Solar and UVI,,Rainfall,,,,,,,,Wind Speed(km/h),,,,Pressure,,,
 ,Temperature(℃),Temperature Low(℃),Temperature High(℃),Feels Like(℃),Dew Point(℃),Humidity(%),Humidity Low(%),Humidity High(%),VPD(kPa),Solar(W/m²),UVI,Rain Rate(mm/hr),Daily(mm),Event(mm),Hourly(mm),24 Hours(mm),Weekly(mm),Monthly(mm),Yearly(mm),Wind Speed(km/h),Wind Gust(km/h),Wind Direction(º),10-minute Average Wind Direction(º),Relative(hPa),Relative Low(hPa),Relative High(hPa),Absolute(hPa)
-2027-01-01 01:00:00,11.7,8.2,15.2,11.7,4.6,62.0,52.0,79.0,0.530,200.8,1,0.0,0.0,12.2,0.0,-,36.9,241.6,1946.9,4.2,34.9,133,-,1015.1,1010.1,1020.9,1001.2
+2027-01-01 01:00:00,12.4,8.2,15.3,12.4,6.8,69.6,52.0,96.0,0.440,200.8,1,7.8,13.7,25.9,6.6,-,50.6,241.6,1946.9,4.8,42.1,211,-,1012.5,1005.5,1020.9,998.7
+2027-01-02 01:00:00,12.2,10.0,14.4,12.2,10.6,90.9,67.0,99.0,0.139,79.8,0,13.8,34.8,60.7,9.7,-,85.4,48.5,48.5,9.5,47.9,315,-,1005.5,1003.0,1010.5,991.9
